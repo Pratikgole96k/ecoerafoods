@@ -38,7 +38,7 @@ export function ProductsPage() {
     <>
       <SEO
         title="Our Products | Ecoera Enterprises - Dehydrated Food Ingredients"
-        description="Explore Ecoera Enterprises' range of dehydrated onion flakes and powder, garlic flakes, moringa powder, dehydrated ginger, tomato powder, kaju (cashew) powder, mixed vegetables and seasonal fruits."
+        description="Explore Ecoera Enterprises' range of dehydrated onion flakes and powder, garlic flakes, moringa powder, dehydrated ginger, tomato powder, kaju (cashew) powder, badam (almond) powder, mixed vegetables and seasonal fruits."
         path="/products"
       />
 

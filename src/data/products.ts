@@ -4,6 +4,7 @@ import moringaImg from '../assets/product-moringa.jpg';
 import gingerImg from '../assets/product-ginger.jpg';
 import tomatoImg from '../assets/product-tomato.jpg';
 import cashewImg from '../assets/product-cashew.jpg';
+import almondImg from '../assets/product-almond.jpg';
 import mixedVegImg from '../assets/product-mixed-veg.jpg';
 import seasonalFruitsImg from '../assets/product-seasonal-fruits.jpg';
 
@@ -145,6 +146,26 @@ export const PRODUCTS: ProductItem[] = [
     image: cashewImg,
     imageAlt:
       'Illustrative photo of creamy ivory kaju (cashew) powder in a matte ceramic bowl beside whole cashew kernels',
+  },
+  {
+    id: 'badam-powder',
+    slug: 'badam-almond-powder',
+    name: 'Badam Powder (Almond Powder)',
+    category: 'Nut Powders',
+    shortDescription:
+      'Finely milled almond powder suited for sweets, bakery, dairy beverages, confectionery and commercial food applications.',
+    description:
+      'Processed badam (almond) powder prepared as a convenient dry ingredient format for sweet makers, bakeries, hotels, beverage blenders, food processors and bulk buyers seeking consistent texture and easy incorporation.',
+    applications: [
+      'Traditional sweets, desserts and confectionery',
+      'Bakery items, cakes, cookies and dry mixes',
+      'Milk beverages, shakes and culinary preparations',
+      'Food processing and bulk ingredient supply',
+    ],
+    availabilityNote: 'Specifications, packing options and supply availability confirmed on enquiry.',
+    image: almondImg,
+    imageAlt:
+      'Illustrative photo of finely milled badam (almond) powder in a matte ceramic bowl beside whole almonds',
   },
   {
     id: 'mixed-vegetables',
