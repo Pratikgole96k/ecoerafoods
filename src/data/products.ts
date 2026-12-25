@@ -3,6 +3,7 @@ import garlicImg from '../assets/product-garlic.jpg';
 import moringaImg from '../assets/product-moringa.jpg';
 import gingerImg from '../assets/product-ginger.jpg';
 import tomatoImg from '../assets/product-tomato.jpg';
+import cashewImg from '../assets/product-cashew.jpg';
 import mixedVegImg from '../assets/product-mixed-veg.jpg';
 import seasonalFruitsImg from '../assets/product-seasonal-fruits.jpg';
 
@@ -10,7 +11,12 @@ export interface ProductItem {
   id: string;
   slug: string;
   name: string;
-  category: 'Dehydrated Vegetables' | 'Leaf Powders' | 'Dehydrated Blends' | 'Seasonal Fruits';
+  category:
+    | 'Dehydrated Vegetables'
+    | 'Leaf Powders'
+    | 'Nut Powders'
+    | 'Dehydrated Blends'
+    | 'Seasonal Fruits';
   shortDescription: string;
   description: string;
   applications: string[];
@@ -119,6 +125,26 @@ export const PRODUCTS: ProductItem[] = [
     image: tomatoImg,
     imageAlt:
       'Illustrative photo of rich red dehydrated tomato powder in a matte ceramic bowl beside a fresh halved tomato',
+  },
+  {
+    id: 'kaju-powder',
+    slug: 'kaju-cashew-powder',
+    name: 'Kaju Powder (Cashew Powder)',
+    category: 'Nut Powders',
+    shortDescription:
+      'Finely milled cashew nut powder intended for sweets, gravies, bakery, confectionery and commercial culinary applications.',
+    description:
+      'Processed kaju (cashew) powder prepared as a convenient dry ingredient format for sweet makers, hotels, catering kitchens, food processors and bulk buyers seeking smooth texture and easy blending without in-house grinding.',
+    applications: [
+      'Traditional sweets, desserts and confectionery',
+      'Rich gravies, sauces and commercial kitchen bases',
+      'Bakery formulations, cookies and dry mixes',
+      'Food processing and bulk ingredient supply',
+    ],
+    availabilityNote: 'Specifications, packing options and supply availability confirmed on enquiry.',
+    image: cashewImg,
+    imageAlt:
+      'Illustrative photo of creamy ivory kaju (cashew) powder in a matte ceramic bowl beside whole cashew kernels',
   },
   {
     id: 'mixed-vegetables',

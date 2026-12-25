@@ -12,6 +12,7 @@ const CATEGORIES = [
   'All',
   'Dehydrated Vegetables',
   'Leaf Powders',
+  'Nut Powders',
   'Dehydrated Blends',
   'Seasonal Fruits',
 ] as const;
@@ -37,7 +38,7 @@ export function ProductsPage() {
     <>
       <SEO
         title="Our Products | Ecoera Enterprises - Dehydrated Food Ingredients"
-        description="Explore Ecoera Enterprises' range of dehydrated onion flakes and powder, garlic flakes, moringa powder, dehydrated ginger, tomato powder, mixed vegetables and seasonal fruits."
+        description="Explore Ecoera Enterprises' range of dehydrated onion flakes and powder, garlic flakes, moringa powder, dehydrated ginger, tomato powder, kaju (cashew) powder, mixed vegetables and seasonal fruits."
         path="/products"
       />
 
