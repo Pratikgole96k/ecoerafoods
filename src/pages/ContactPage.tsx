@@ -13,6 +13,7 @@ import { PageHero } from '../components/PageHero';
 import { SectionHeader } from '../components/SectionHeader';
 import { Reveal } from '../components/Reveal';
 import { EnquiryForm } from '../components/EnquiryForm';
+import { GoogleReviewsSection } from '../components/GoogleReviewsSection';
 import { COMPANY } from '../data/company';
 import sustainabilityFarmImg from '../assets/sustainability-farm.jpg';
 
@@ -254,6 +255,7 @@ export function ContactPage() {
           </Reveal>
         </div>
       </section>
+      <GoogleReviewsSection />
     </>
   );
 }

@@ -25,6 +25,7 @@ import { SEO } from '../components/SEO';
 import { SectionHeader } from '../components/SectionHeader';
 import { Reveal } from '../components/Reveal';
 import { CTASection } from '../components/CTASection';
+import { GoogleReviewsSection } from '../components/GoogleReviewsSection';
 import { PRODUCTS } from '../data/products';
 import { PROCESS_PREVIEW_STAGES } from '../data/process';
 import { INDUSTRIES, WHY_CHOOSE_FEATURES } from '../data/industries';
@@ -435,6 +436,9 @@ export function HomePage() {
           </Reveal>
         </div>
       </section>
+
+      {/* Google Reviews CTA */}
+      <GoogleReviewsSection />
 
       {/* Section G: CTA */}
       <CTASection
