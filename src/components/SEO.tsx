@@ -65,7 +65,7 @@ export function SEO({ title, description, path = '/' }: SEOProps) {
       },
       hasMap: COMPANY.mapsUrl,
       sameAs: [COMPANY.instagramUrl],
-      url: `https://ecoeraenterprises.com${path}`,
+      url: `https://ecoerafoods.vercel.app${path}`,
     };
 
     script.textContent = JSON.stringify(structuredData);

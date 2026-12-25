@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ecoeraenterprises.com/sitemap.xml
+Sitemap: https://ecoerafoods.vercel.app/sitemap.xml
