@@ -25,7 +25,7 @@ export function AboutPage() {
     <>
       <SEO
         title="About Us | Ecoera Enterprises - Nashik"
-        description="Learn about Ecoera Enterprises, a fruit and vegetable dehydration manufacturing proprietorship based in Bhopegaon, Dindori, Nashik, Maharashtra, promoted by Mr. Rushikesh Kawale."
+        description="Learn about Ecoera Enterprises, a fruit and vegetable dehydration manufacturing proprietorship based in Bopegaon, Dindori, Nashik, Maharashtra, promoted by Mr. Rushikesh Kawale."
         path="/about"
       />
 
@@ -63,7 +63,7 @@ export function AboutPage() {
             <div className="mt-5 space-y-4 text-[0.98rem] leading-relaxed text-[#252A27]/85">
               <p>
                 Ecoera Enterprises is a food processing and manufacturing enterprise
-                located in Bhopegaon, Taluka Dindori, District Nashik, Maharashtra. The
+                located in Bopegaon, Tal. Dindori, Dist. Nashik, Maharashtra. The
                 business focuses on the dehydration of fruits and vegetables to create
                 value-added food ingredients for domestic food businesses and bulk buyers.
               </p>
@@ -132,7 +132,7 @@ export function AboutPage() {
                 <div className="flex flex-col justify-between gap-1 sm:flex-row">
                   <dt className="font-medium text-[#5A635D]">Location</dt>
                   <dd className="font-semibold text-[#173D2B] sm:text-right">
-                    Bhopegaon, Dindori, Nashik
+                    Bopegaon, Dindori, Nashik
                   </dd>
                 </div>
               </dl>

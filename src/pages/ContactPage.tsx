@@ -22,7 +22,7 @@ export function ContactPage() {
     <>
       <SEO
         title="Contact Us | Ecoera Enterprises - Dindori, Nashik"
-        description="Contact Ecoera Enterprises in Bhopegaon, Dindori, Nashik, Maharashtra for dehydrated fruit and vegetable ingredient enquiries. Call +91 9371949382 or email ecoeraenterprises29@gmail.com."
+        description="Contact Ecoera Enterprises in Bopegaon, Dindori, Nashik, Maharashtra for dehydrated fruit and vegetable ingredient enquiries. Call +91 9371949382 or email ecoeraenterprises29@gmail.com."
         path="/contact"
       />
 
@@ -220,7 +220,7 @@ export function ContactPage() {
             <div className="mt-8 overflow-hidden rounded-3xl border border-[#DCE7D8] bg-[#173D2B] text-white shadow-sm">
               <div className="relative h-[300px] w-full bg-[#DCE7D8] sm:h-[340px]">
                 <iframe
-                  title="Ecoera Enterprises Location — Bhopegaon, Dindori, Nashik"
+                  title="Ecoera Enterprises Location — Bopegaon, Dindori, Nashik"
                   src={COMPANY.mapsEmbedUrl}
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
@@ -234,10 +234,10 @@ export function ContactPage() {
                     Visit / Location
                   </p>
                   <h3 className="mt-1.5 font-serif text-xl font-medium text-white sm:text-2xl">
-                    Bhopegaon, Taluka Dindori, Nashik
+                    Bopegaon, Tal. Dindori, Dist. Nashik
                   </h3>
                   <p className="mt-1 text-sm text-[#DCE7D8]/85">
-                    Maharashtra &ndash; 422204, India
+                    Maharashtra &ndash; 422205, India
                   </p>
                 </div>
                 <a

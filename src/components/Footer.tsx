@@ -24,7 +24,7 @@ export function Footer() {
             </p>
             <p className="mt-3 max-w-sm text-sm leading-relaxed text-[#DCE7D8]/80">
               A fruit and vegetable dehydration and food processing enterprise based in
-              Bhopegaon, Dindori, Nashik, Maharashtra, offering value-added dehydrated
+              Bopegaon, Dindori, Nashik, Maharashtra, offering value-added dehydrated
               ingredients for food businesses and bulk buyers.
             </p>
 

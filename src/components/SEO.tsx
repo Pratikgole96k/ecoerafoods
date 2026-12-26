@@ -78,10 +78,10 @@ export function SEO({ title, description, path = '/' }: SEOProps) {
       },
       address: {
         '@type': 'PostalAddress',
-        streetAddress: 'At Post Bhopegaon, Taluka Dindori',
+        streetAddress: 'At Post Bopegaon, Tal. Dindori',
         addressLocality: 'Nashik',
         addressRegion: 'Maharashtra',
-        postalCode: '422204',
+        postalCode: '422205',
         addressCountry: 'IN',
       },
       geo: {

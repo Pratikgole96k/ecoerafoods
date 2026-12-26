@@ -182,7 +182,7 @@ export function HomePage() {
             <SectionHeader
               eyebrow="About Ecoera"
               title="Connecting Fresh Agricultural Produce with Reliable Food Ingredients"
-              description="Based in Bhopegaon, Taluka Dindori, District Nashik, Maharashtra, Ecoera Enterprises is a fruit and vegetable dehydration manufacturing business built to serve domestic food processors, traders and institutional buyers."
+              description="Based in Bopegaon, Tal. Dindori, Dist. Nashik, Maharashtra, Ecoera Enterprises is a fruit and vegetable dehydration manufacturing business built to serve domestic food processors, traders and institutional buyers."
             />
 
             <ul className="mt-7 grid gap-3 sm:grid-cols-2">

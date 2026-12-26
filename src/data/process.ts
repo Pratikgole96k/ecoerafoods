@@ -94,7 +94,7 @@ export const PROCESS_STAGES: ProcessStage[] = [
     title: 'Dispatch',
     summary: 'Coordinated dispatch to food businesses, traders and bulk buyers.',
     detail:
-      'Orders are organised and prepared for reliable dispatch from Bhopegaon, Dindori, Nashik in coordination with agreed buyer requirements.',
+      'Orders are organised and prepared for reliable dispatch from Bopegaon, Dindori, Nashik in coordination with agreed buyer requirements.',
     iconName: 'truck',
   },
 ];

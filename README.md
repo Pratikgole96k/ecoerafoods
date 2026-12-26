@@ -2,7 +2,7 @@
 
 **Live Demo:** [https://ecoerafoods.vercel.app](https://ecoerafoods.vercel.app)
 
-Corporate multi-page website for **Ecoera Enterprises**, a fruit and vegetable dehydration and food processing business based in Bhopegaon, Taluka Dindori, District Nashik, Maharashtra, India.
+Corporate multi-page website for **Ecoera Enterprises**, a fruit and vegetable dehydration and food processing business based in Bopegaon, Tal. Dindori, Dist. Nashik, Maharashtra, India.
 
 ## Tech Stack
 - React 18 + TypeScript

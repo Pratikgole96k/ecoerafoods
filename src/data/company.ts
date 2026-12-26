@@ -7,10 +7,10 @@ export const COMPANY = {
   founder: 'Mr. Rushikesh Kawale',
   founderTitle: 'Founder & Promoter, Ecoera Enterprises',
   constitution: 'Proprietorship',
-  addressLine1: 'At Post Bhopegaon, Taluka Dindori,',
-  addressLine2: 'District Nashik, Maharashtra – 422204, India.',
+  addressLine1: 'At Post Bopegaon, Tal. Dindori,',
+  addressLine2: 'Dist. Nashik, Maharashtra – 422205, India.',
   fullAddress:
-    'At Post Bhopegaon, Taluka Dindori, District Nashik, Maharashtra – 422204, India.',
+    'At Post Bopegaon, Tal. Dindori, Dist. Nashik, Maharashtra – 422205, India.',
   cityRegion: 'Dindori, Nashik, Maharashtra',
   phoneDisplay: '+91 9371949382',
   phoneHref: 'tel:+919371949382',
